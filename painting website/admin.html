@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin - Painting Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Admin Panel</h2>
+    <div id="loginBox">
+      <p>Enter admin password to manage paintings.</p>
+      <input id="adminPassword" type="password" placeholder="Password">
+      <button id="loginBtn" class="btn">Login</button>
+      <a href="index.html" class="btn outline">Back to site</a>
+    </div>
+
+    <div id="adminArea" hidden>
+      <h3>Paintings Management</h3>
+      <form id="addPaintForm">
+        <div class="form-row"><label>Title</label><input id="pTitle" required></div>
+        <div class="form-row"><label>Image URL</label><input id="pImg" required></div>
+        <div class="form-row"><label>Price (PKR)</label><input id="pPrice" type="number" required></div>
+        <div class="form-actions">
+          <button type="submit" class="btn">Add Painting</button>
+          <button id="logoutBtn" type="button" class="btn outline">Logout</button>
+        </div>
+      </form>
+
+      <div id="paintList"></div>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

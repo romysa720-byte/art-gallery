@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Painting Gallery</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="nav">
+		<div class="container nav-inner">
+			<h1 class="brand">Painting Studio</h1>
+			<nav>
+				<a href="#hero">Home</a>
+				<a href="#gallery">Gallery</a>
+				<a href="#reviews">Reviews</a>
+				<a href="#contact">Contact</a>
+				<a class="admin-link" href="admin.html">Admin</a>
+			</nav>
+		</div>
+	</header>
+
+	<section id="hero" class="hero">
+		<div class="container hero-inner">
+			<div>
+				<h2>Original Paintings — Handcrafted Works</h2>
+				<p>Discover unique art pieces. Order directly or contact via WhatsApp.</p>
+				<div class="hero-actions">
+					<a class="btn" href="#gallery">Browse Paintings</a>
+					<a class="btn outline" id="whatsappBtn" href="#contact">Contact WhatsApp</a>
+				</div>
+			</div>
+			<img src="https://picsum.photos/seed/art/640/420" alt="hero painting">
+		</div>
+	</section>
+
+	<main class="container">
+		<section id="gallery" class="gallery">
+			<h3>Paintings</h3>
+			<div id="paintings" class="paintings-grid"></div>
+		</section>
+
+		<section id="reviews" class="reviews">
+			<h3>Reviews</h3>
+			<div class="review-list">
+				<blockquote>"Beautiful pieces and fast delivery." — Sara</blockquote>
+				<blockquote>"Excellent craftsmanship." — Ali</blockquote>
+			</div>
+		</section>
+
+		<section id="order-section" class="order-section" hidden>
+			<h3>Place Order</h3>
+			<form id="orderForm">
+				<input type="hidden" id="orderPaintingId">
+				<div class="form-row">
+					<label>Name</label>
+					<input id="customerName" required>
+				</div>
+				<div class="form-row">
+					<label>Phone</label>
+					<input id="customerPhone" required>
+				</div>
+				<div class="form-row">
+					<label>Payment Method</label>
+					<select id="paymentMethod">
+						<option value="jazzcash">JazzCash</option>
+						<option value="easypaisa">EasyPaisa</option>
+					</select>
+				</div>
+				<div class="form-row">
+					<label>Notes</label>
+					<textarea id="orderNotes" rows="3"></textarea>
+				</div>
+				<div class="form-actions">
+					<button type="submit" class="btn">Confirm & Generate WhatsApp</button>
+					<button type="button" id="cancelOrder" class="btn outline">Cancel</button>
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<footer id="contact" class="footer">
+		<div class="container footer-inner">
+			<div>
+				<h4>Contact</h4>
+				<p>WhatsApp: <a id="whatsappLink" href="#">Chat on WhatsApp</a></p>
+				<p>Payments: JazzCash / EasyPaisa (instructions shown during checkout)</p>
+			</div>
+			<div>
+				<h4>About</h4>
+				<p>© 2026 Painting Studio</p>
+			</div>
+		</div>
+	</footer>
+
+	<template id="paintingTpl">
+		<div class="card">
+			<img class="card-img" src="" alt="painting">
+			<div class="card-body">
+				<h4 class="card-title"></h4>
+				<p class="card-price"></p>
+				<div class="card-actions">
+					<button class="btn order-btn">Order</button>
+				</div>
+			</div>
+		</div>
+	</template>
+
+	<script src="script.js"></script>
+</body>
+</html>
